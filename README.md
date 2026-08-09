@@ -851,7 +851,7 @@ Once production deployment is configured, the live application URL will be liste
 
 **Live Application:**
 
-`[LIVE_DEPLOYMENT_URL]`
+(https://abtalks-60-day-challenge-black.vercel.app/)
 
 The deployed application will provide the production version of the ABTalks experience.
 
@@ -873,7 +873,7 @@ The submission includes:
 | Resource         | Location                                               |
 | ---------------- | ------------------------------------------------------ |
 | Source Code      | https://github.com/raJEEv02kr/abtalks-60-day-challenge |
-| Live Application | `[LIVE_DEPLOYMENT_URL]`                                |
+| Live Application | https://abtalks-60-day-challenge-black.vercel.app/`    |
 | AI Usage Log     | [`PROMPTS.md`](./PROMPTS.md)                           |
 
 ---
